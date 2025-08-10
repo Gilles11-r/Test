@@ -1,0 +1,83 @@
+body{
+  background: linear-gradient(135deg,#111,#222,#000,#1AA,#A0A);
+  height: 100vh;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wide {
+    height: 25%;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: ;
+
+}
+.louse1,
+.louse2,
+.louse3,
+.louse4,
+.louse5,
+.louse6 {
+    height: 30px;
+    width: 5px;
+    background-color: rgb(153, 34, 117);
+    margin: 10px;
+    border-radius: 25px;
+    animation: 2s win linear infinite;
+}
+
+@keyframes win {
+   0%{ transform: scale(1.2);
+margin: 15px; background-color: rgba(255, 150, 200, 0.5);}
+   50%{ transform: scale(3);
+margin: 15px; background-color: rgba(150, 200, 0, 0.8);}
+   100%{ transform: scale(1.1);
+    margin: 15px;}
+   
+}
+
+.soul.louse1:nth-child(1){
+    animation-delay: 0.1s;
+}
+
+.soul.louse2:nth-child(2){
+    animation-delay: 0.5s;
+}
+
+.soul.louse3:nth-child(3){
+    animation-delay: 0.9s;
+}
+
+.soul.louse4:nth-child(4){
+    animation-delay: 1.3s;
+}
+
+.soul.louse5:nth-child(5){
+    animation-delay: 1.7s;
+}
+
+.soul.louse6:nth-child(6){
+    animation-delay: 2s;
+}
+
+.soul.louse5:nth-child(7){
+    animation-delay: 1.7s;
+}
+
+.soul.louse4:nth-child(8){
+    animation-delay: 1.3s;
+}
+
+.soul.louse3:nth-child(9){
+    animation-delay: 0.9s;
+}
+
+.soul.louse2:nth-child(10){
+    animation-delay: 0.5s;
+}
+
+.soul.louse1:nth-child(11){
+    animation-delay: 0.1s;
+}
